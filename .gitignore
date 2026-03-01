@@ -48,3 +48,4 @@ environment.yml
 
 # Claude Code project-specific settings
 .claude/
+CLAUDE.md
