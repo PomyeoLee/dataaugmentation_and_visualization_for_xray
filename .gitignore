@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs & runtime output
+*.log
+nohup.out
+
+# Temporary files
+temp_image.jpg
+
+# Environment / secrets
+.env
+*.env
+
+# Conda environment export (system-specific paths)
+environment.yml
+
+# Claude Code project-specific settings
+.claude/

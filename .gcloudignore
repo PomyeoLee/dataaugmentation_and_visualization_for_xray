@@ -1,0 +1,56 @@
+# .gcloudignore file for Streamlit X-ray Interpreter app
+
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+nohup.out
+
+# Temporary files
+temp_image.jpg
+
+# Local-only files
+CLAUDE.md
+.claude/
+
+# Keep only the requirements file we need
+requirements.txt
+!requirements-cloud.txt
+
+# Include the .dockerignore file itself
+!.dockerignore
