@@ -6,6 +6,10 @@ Built with [Streamlit](https://streamlit.io/), deployed on [Google Cloud Run](ht
 
 ---
 
+![Demo](assets/demo.png)
+
+---
+
 ## Features
 
 - **Pneumonia Detection** — CheXNet-based binary classifier with 0–1 confidence score
